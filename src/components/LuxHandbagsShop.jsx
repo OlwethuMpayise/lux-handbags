@@ -27,7 +27,7 @@ import brown3 from "@/assets/Bags Photos/Brown and cream2.jpg"
 // --------------------------------------------------
 // CONFIG
 // --------------------------------------------------
-const CONTACT_EMAIL = "orders@everlux.co.za"; // TODO: change to your email
+const CONTACT_EMAIL = "olwethumpayise@gmail.com"; // TODO: change to your email
 const currency = (n) => new Intl.NumberFormat("en-ZA", { style: "currency", currency: "ZAR", maximumFractionDigits: 0 }).format(n);
 
 // --------------------------------------------------
